@@ -1,0 +1,12 @@
+streamlit>=1.36.0
+pandas>=2.2.2
+numpy>=1.26.4
+plotly>=5.22.0
+python-dateutil>=2.9.0
+requests>=2.32.3
+beautifulsoup4>=4.12.3
+lxml>=5.2.2
+selenium>=4.23.1
+webdriver-manager>=4.0.2
+sqlalchemy>=2.0.31
+sqlite-utils>=3.37
